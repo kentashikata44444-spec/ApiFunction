@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Dp33DpCInWc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\k-shikata\\Desktop\\ApiFunction\\ApiFunction.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\k-shikata\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.9\\microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512",
+    "C:\\Users\\k-shikata\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\k-shikata\\.nuget\\packages\\npgsql\\10.0.3\\npgsql.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
